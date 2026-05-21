@@ -1,0 +1,27 @@
+{
+  "name": "solanaguard",
+  "version": "1.0.0",
+  "description": "Autonomous Solana token intelligence agent",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test:scanner": "node src/scanner.js",
+    "test:claude": "node src/apis/claude.js",
+    "test:flux": "node src/apis/flux.js",
+    "test:tts": "node src/apis/tts.js",
+    "test:workflow": "node src/workflow.js"
+  },
+  "dependencies": {
+    "@acedatacloud/sdk": "latest",
+    "@acedatacloud/x402-client": "latest",
+    "@coral-xyz/anchor": "^0.30.0",
+    "@oobe-protocol-labs/synapse-sap-sdk": "latest",
+    "@solana/web3.js": "^1.95.0",
+    "axios": "^1.7.9",
+    "bs58": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "node-cron": "^3.0.3",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
